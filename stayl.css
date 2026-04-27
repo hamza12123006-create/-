@@ -1,0 +1,81 @@
+/* تنسيق جسم الصفحة */
+body {
+    font-family: Arial, sans-serif; /* تعيين نوع الخط */
+    direction: rtl; /* اتجاه النص من اليمين لليسار (للعربية) */
+    text-align: center; /* محاذاة النص في المنتصف */
+    color: #fff; /* تعيين لون النص إلى الأبيض */
+    background-image: url("IMG-20260427-WA0004.jpg"); /* تعيين صورة الخلفية */
+    background-size: cover; /* جعل الخلفية تغطي كامل الشاشة */
+    background-repeat: no-repeat; /* عدم تكرار الخلفية */
+    background-attachment: fixed; /* جعل الخلفية ثابتة أثناء التمرير */
+    margin-bottom: 79PX; /* إضافة مسافة من الأسفل */
+}
+
+/* تنسيق الترويسة */
+header {
+    background-color: rgb(0, 0, 0); /* تعيين لون الخلفية إلى الأسود */
+    color: #fff; /* تعيين لون النص إلى الأبيض */
+    padding: 15px; /* إضافة مسافة داخلية (padding) */
+    margin: 10px; /* إضافة هامش خارجي */
+    border-radius: 10px; /* إضافة حواف دائرية */
+    box-shadow: 0px 0px 10px #31014b; /* إضافة تأثير الظل */
+}
+
+/* تنسيق روابط التصفح (الـ Navigation) */
+nav a {
+    color: #fff; /* تعيين لون النص إلى الأبيض */
+    margin: 0 15px; /* إضافة مسافة بين الروابط */
+    text-decoration: none; /* إزالة التسطير من الروابط */
+    font-weight: bold; /* جعل النص عريض */
+}
+
+/* تنسيق الحاوية (Container) */
+.container {
+    width: 80%; /* تعيين عرض الحاوية إلى 80% من العرض الكامل */
+    margin: 20px auto; /* إضافة مسافة من الأعلى والأسفل وتوسيط الحاوية */
+}
+
+/* تنسيق المنتجات */
+.product {
+    background: black; /* تعيين لون الخلفية إلى الأسود */
+    color: #fff; /* تعيين لون النص إلى الأبيض */
+    padding: 15px; /* إضافة مسافة داخلية */
+    margin: 15px; /* إضافة هامش خارجي */
+    border-radius: 10px; /* إضافة حواف دائرية */
+    box-shadow: 0px 0px 10px #31014b; /* إضافة تأثير الظل */
+}
+
+/* تنسيق التذييل (Footer) */
+footer {
+    background-color: black; /* تعيين لون الخلفية إلى الأسود */
+    color: #fff; /* تعيين لون النص إلى الأبيض */
+    padding: 10px; /* إضافة مسافة داخلية */
+    margin-top: 150px; /* إضافة مسافة من الأعلى */
+    box-shadow: 0px 0px 10px #31014b; /* إضافة تأثير الظل */
+    border-radius: 25px; /* إضافة حواف دائرية */
+    position: fixed; /* جعل التذييل ثابتًا في أسفل الصفحة */
+    bottom: 10px; /* إضافة مسافة من الأسفل */
+    left: 0; /* تعيين التذييل ليلتصق بالجوانب اليسرى */
+    width: 98%; /* جعل عرض التذييل 98% */
+    z-index: 9999; /* جعل التذييل في أعلى الطبقات */
+}
+.product {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-10px); /* رفع المنتج قليلاً */
+    box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.3); /* إضافة ظل أعمق */
+}
+body {
+    animation: fadeIn 2s ease-out; /* تأثير الظهور عند تحميل الصفحة */
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
